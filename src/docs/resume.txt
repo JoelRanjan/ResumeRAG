@@ -1,0 +1,196 @@
+# Joel Ranjan Enarathi
+
+## Personal Information
+
+Joel Ranjan Enarathi is based in Hyderabad, India. His contact email
+address is joelranjan1825@gmail.com and his phone number is
++91-7993007890. His LinkedIn profile is
+https://www.linkedin.com/in/joel-ranjan-enarathi/.
+
+## Professional Profile
+Joel Ranjan Enarathi is a frontend and full-stack web developer with
+total 4.8+ years of professional experience in Software development. His work includes identifying
+web-based user interactions and designing and implementing responsive
+user-interface components using React concepts. He has experience
+translating designs and wireframes into high-quality code and developing
+application interfaces through JavaScript and ReactJS workflows. His
+professional skills include monitoring and maintaining frontend
+performance, troubleshooting, and debugging to improve application
+performance. His technical background also includes backend technologies
+and application development tools.
+
+## Professional Experience
+
+### Tata Consultancy Services — System Engineer | February 2025–Present
+
+At Tata Consultancy Services, Joel works as a System Engineer. He
+implemented the end-to-end functionality of a feature called “Demokit”,
+through which multiple items are sent together as a kit to a customer.
+The Demokit functionality uses existing promotions and
+quantity-restriction APIs from OCC and SSEs. SSE stands for Server Side
+Extensions. Joel also developed a new application through which the
+business team can choose which items should be included in a Demokit.
+
+Alongside this work, Joel collaborated with a team on a project to
+migrate an application from Knockout JS to React. The team completed 60%
+of the project. The technology stack associated with this work includes
+HTML5, CSS3, OCC, JavaScript, Knockout JS, React, Redux, Redux-Saga, and
+Figma.
+
+### Napier Healthcare — Associate Software Engineer | March 2022–January 2025
+
+At Napier Healthcare, Joel worked as an Associate Software Engineer. He
+was the sole frontend developer on an application transitioning from a
+single-facility setup to a multi-facility setup. This work was completed
+with 90% accuracy. He implemented multi-timezone functionality for five
+modules in a multi-facility project.
+
+Joel developed a new Vaccination Master module based on client
+specifications. The module achieved 95% efficiency in production. He
+also contributed to the security team by addressing project security
+concerns, with the work achieving 74% coverage through a Veracode scan.
+
+His work at Napier Healthcare also included collaborating on a separate
+application migration from AngularJS to React. The team completed 60% of
+this migration. He debugged and resolved more than 60% of customer
+tickets within specified timelines and successfully delivered proof of
+concepts in an agile environment to meet team objectives.
+
+The technology stack associated with his work at Napier Healthcare
+includes HTML, CSS, Bootstrap, JavaScript, Angular JS, React.js, Redux,
+MySQL, and Figma.
+
+## Internship Experience
+
+### RGUKT IIIT University — Food Ordering App | September 2021–December 2021
+
+Joel undertook an internship at RGUKT IIIT involving a Food Ordering
+App. The application used live APIs to retrieve JSON data and display it
+in the user interface. It displayed restaurant cards with details of
+restaurants in the user’s location so that a restaurant could be
+selected.
+
+Redux store functionality was used to implement the add-to-cart feature.
+Application performance was optimized through lazy loading and efficient
+state management with Redux. The technology stack used for the project
+included HTML5, Tailwind CSS, ReactJS, and Redux Toolkit.
+
+## Projects
+
+### YouTube Clone App
+
+The YouTube Clone App uses YouTube sample APIs for data fetching and
+demonstrates video suggestions based on locality. It includes
+watch-later and comment functionalities managed through a Redux store.
+Debouncing was applied to optimize API-call efficiency. The application
+also displays live comments for live YouTube videos. The technology
+stack includes HTML5, Tailwind CSS, ReactJS, Redux Toolkit, and
+Firebase.
+
+### Dev-Connect App
+
+Dev-Connect is a full-stack developer networking platform with secure
+authentication, profile management, and connection workflows. Its
+frontend was built using React, Redux, and Tailwind CSS to provide an
+intuitive and responsive user interface. Backend services were
+implemented using Node.js (NodeJS) and Express, with MongoDB, JWT, and
+bcrypt used for secure data handling. The application also includes feed-based
+user discovery and request management to support a social-networking
+experience. The technology stack includes HTML5, Tailwind CSS, ReactJS,
+Redux Toolkit, Node.js (NodeJS), Express, EJS, and MongoDB.
+
+## Technical Skills
+
+### Frontend Technologies and Frameworks
+
+Joel’s frontend technologies and frameworks include React, ReactJS,
+Redux, Flux, HTML5, CSS3, Tailwind CSS, Bootstrap, AngularJS, and
+Knockout JS.
+
+### Programming Languages
+
+His listed programming languages are JavaScript and TypeScript.
+JavaScript is used in his application-interface development work and
+ReactJS workflows.
+
+### Frontend Development Tools
+
+His frontend development tools include Babel, Webpack, and NPM.
+
+### Testing Tools
+
+His testing tools include Jest, Enzyme, and React Testing Library.
+
+### Backend Technologies and Concepts
+
+His backend technologies and concepts include Node.js (NodeJS), Express,
+MongoDB, Firebase, MVC, REST API, and MySQL. Joel used Node.js and Express
+to implement backend services for the Dev-Connect project.
+
+### Version Control
+
+His version-control tools include Git, GitHub, and GitLab.
+
+### Other Tools and IDEs
+
+His other tools and development environments include Visual Studio,
+Eclipse, Postman, Jira, SQL Server Studio 17, Veracode, Git Bash, and
+OCC.
+
+### Other Professional and Technical Skills
+
+His other listed skills include UI designing, coding, application
+designing, translation, debugging, frontend architecture, performance
+improvement, performance testing, troubleshooting, Progressive Web
+Applications (PWA), frontend performance, feature designing, responsive
+web design, webpage designing, webpage optimization, project delivery,
+“Client Surviving”, Agile, and ES6.
+
+## Education
+
+### Bachelor of Technology — RGUKT IIIT | 2017–2021
+
+Joel completed a Bachelor of Technology at RGUKT IIIT, Idupulapaya,
+Andhra Pradesh, India. His branch was Electronics and Communication
+Engineering (ECE), and his CGPA was 8.1.
+
+### Class XII — RGUKT IIIT (PUC) | 2015–2017
+
+Joel studied Class XII at RGUKT IIIT (PUC), R.K Valley, Vempalli, Andhra
+Pradesh. His CGPA was 8.6.
+
+## Certifications and Achievements
+
+### Anthropic Claude Certificate
+
+Joel holds an Anthropic Claude Certificate, an AI certification.
+
+### Certificate of Appreciation from Motorola Solutions
+
+Joel received a Certificate of Appreciation from Motorola Solutions.
+This is an appreciation certificate and does not have a separate
+official title.
+
+## Language
+
+Joel’s listed language is English, with fluent proficiency.
+
+## Career Overview
+
+Joel’s professional career includes frontend and full-stack development
+work at Napier Healthcare and Tata Consultancy Services. At Napier
+Healthcare, from March 2022 to January 2025, his work included
+multi-facility application development, multi-timezone functionality,
+development of a Vaccination Master module, project security
+contributions, customer-ticket resolution, proof-of-concept delivery,
+and an AngularJS-to-React migration project. From February 2025 onward,
+he has worked at Tata Consultancy Services as a System Engineer,
+contributing to the Demokit feature and a separate Knockout JS-to-React
+migration project.
+
+His project experience also includes a Food Ordering App internship
+project, a YouTube Clone App, and Dev-Connect, a full-stack developer
+networking platform. His technical experience spans frontend
+technologies, JavaScript development, state management, backend
+services, databases, APIs, testing tools, version control, and
+development tools.
